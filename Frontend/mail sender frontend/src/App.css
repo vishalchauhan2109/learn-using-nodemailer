@@ -1,0 +1,32 @@
+/* Full screen center */
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f3f4f6;
+}
+
+/* Button styling */
+.send-btn {
+  background-color: #3b82f6;
+  color: white;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.send-btn:hover {
+  background-color: #2563eb;
+}
+
+/* Status text */
+.status {
+  margin-top: 15px;
+  font-size: 16px;
+}
